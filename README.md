@@ -28,7 +28,3 @@ Below are some of my recent academic projects highlighting both mathematical the
 * 📌 **[Link to Repo] End-to-End Statistical Analysis**
   * Comprehensive statistical study and modeling on a csv dataset. 
   * *Course: Linear Models | Grade: 17.25/20*
- 
-* 📌 **[Link to Repo] Superconductor Temperature Prediction**
-  * Applied machine learning models to predict the critical temperature of superconductors based on their extracted features.
-  * *Course: Statistical Learning | Grade: 16.5/20*
