@@ -21,7 +21,7 @@ To deepen my understanding of core algorithms and ML theory, I am currently work
 ### 💻 Featured Projects
 Below are some of my recent academic projects highlighting both mathematical theory and code implementation.
 
-* 📌 **[Link to Repo] Variance Reduction in Monte Carlo Methods**
+* 📌 **Variance Reduction in Monte Carlo Methods (https://github.com/lyesbouchoucha/monte-carlo-variance-reduction)**
   * Implemented and compared various variance reduction techniques during graded lab. 
   * *Course: Monte Carlo Methods | Grade: 19.75/20*
 
