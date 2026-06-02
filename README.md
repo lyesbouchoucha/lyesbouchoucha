@@ -25,6 +25,6 @@ Below are some of my recent academic projects highlighting both mathematical the
   * Implemented and compared various variance reduction techniques during graded lab. 
   * *Course: Monte Carlo Methods | Grade: 19.75/20*
 
-* 📌 **[Link to Repo] End-to-End Statistical Analysis**
+* 📌 **End-to-End Statistical Analysis (https://github.com/lyesbouchoucha/linear-models-data-analysis)**
   * Comprehensive statistical study and modeling on a csv dataset. 
   * *Course: Linear Models | Grade: 17.25/20*
