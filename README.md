@@ -1,4 +1,4 @@
-# Hi, I'm Lyes.
+# Hi! my name is Lyes,
 
 I am currently completing my Master's in Statistical and Financial (M2 ISF). 
 
