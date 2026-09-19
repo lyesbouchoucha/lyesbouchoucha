@@ -1,5 +1,5 @@
 # Hi! my name is Lyes,
 
-I am currently completing my Master's in Statistical and Financial engineering (M2 ISF). 
+I am currently completing my Master's in Statistics. 
 
-My focus lies at the intersection of machine learning, computer science and finance. I believe that building robust systems requires a dual approach: a deep understanding of the underlying mathematics combined with the computer science to implement them efficiently.
+My focus lies at the intersection of machine learning and computer science. I believe that building robust systems requires a dual approach: a deep understanding of the underlying mathematics combined with the computer science to implement them efficiently.
